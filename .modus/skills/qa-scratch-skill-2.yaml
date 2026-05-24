@@ -20,9 +20,7 @@ spec:
         use: true
         manage: true
     guardrails:
-      - name: qa-guard
-        description: block bad stuff
-        action: block
+      - Never share PII in QA
     ownerUserId: user_394iVT1ubV3OXrGmIqI0a8QrXLP
     ownerEmail: eladdo@modus.direct
   interfaces: []
