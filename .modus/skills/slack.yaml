@@ -13,7 +13,6 @@ spec:
       rules:
         allowedChannelIds:
           - C0AMA621SUW
-          - C0ANUAAELD9
       actions:
         - OpenDm
         - GetUserInfo
@@ -51,6 +50,8 @@ spec:
         use: true
         manage: true
     guardrails: []
+    ownerUserId: null
+    ownerEmail: null
   interfaces:
     - id: interface_1777905368723
       type: mcp
