@@ -11,7 +11,8 @@ spec:
   toolset: {}
   supervision:
     subordinates: []
-  connections: []
+  connections:
+    - connectionUid: e25254f5-22b3-4380-add4-4985706b7c1c
   contexts: []
   access:
     groupPermissions:
