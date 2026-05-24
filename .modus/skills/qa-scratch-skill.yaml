@@ -4,7 +4,7 @@ metadata:
   externalUid: 87fef8b4-64d9-483e-95be-ba4a51b5be7d
   name: QA Scratch Skill
 spec:
-  description: "QA desc smoke A.1.2"
+  description: "QA scratch baseline re-apply"
   expectedOutput: ""
   model: anthropic/claude-sonnet-4.6
   instructions: []
