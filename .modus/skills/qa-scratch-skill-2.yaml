@@ -5,7 +5,7 @@ metadata:
   name: QA Scratch Skill
 spec:
   description: QA desc A.1.2 batch
-  expectedOutput: ""
+  expectedOutput: "QA expected out"
   model: anthropic/claude-sonnet-4.6
   instructions: []
   toolset: {}
