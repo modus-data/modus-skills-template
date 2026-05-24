@@ -1,10 +1,10 @@
 apiVersion: modus.dev/v1
 kind: Skill
 metadata:
-  externalUid: 32999767-df70-4d7a-a687-4632a78cfefcA Second Skill
-  name: QA second baseline
+  externalUid: 32999767-df70-4d7a-a687-4632a78cfefc
+  name: QA Second Skill
 spec:
-  description: 
+  description: "QA second baseline"
   expectedOutput: ""
   model: anthropic/claude-sonnet-4.6
   instructions: []

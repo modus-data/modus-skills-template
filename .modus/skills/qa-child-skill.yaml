@@ -1,10 +1,10 @@
 apiVersion: modus.dev/v1
 kind: Skill
 metadata:
-  externalUid: 9e62c635-1ffd-4f9c-a11c-3583278d748eA Child Skill
-  name: QA child baseline
+  externalUid: 9e62c635-1ffd-4f9c-a11c-3583278d748e
+  name: QA Child Skill
 spec:
-  description: 
+  description: "QA child baseline"
   expectedOutput: ""
   model: anthropic/claude-sonnet-4.6
   instructions: []
