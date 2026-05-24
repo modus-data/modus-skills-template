@@ -1,0 +1,22 @@
+apiVersion: modus.dev/v1
+kind: Agent
+metadata:
+  externalUid: 43e2f87b-96b8-485f-a0cf-821e28709ab0
+  name: test
+spec:
+  type: task
+  description: ""
+  trigger:
+    type: manual
+  agentSelection:
+    agents:
+      - skill: web
+        priorityOrder: 1
+    model: claude-sonnet-4.6
+  workflowStructure:
+    nodes: []
+    edges: []
+  access:
+    groupPermissions: {}
+    guardrails: []
+  interfaces: []

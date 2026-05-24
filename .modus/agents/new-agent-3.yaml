@@ -1,0 +1,90 @@
+apiVersion: modus.dev/v1
+kind: Agent
+metadata:
+  externalUid: 2868ff6b-dc91-4561-ba9b-61c0c65c81ca
+  name: New Agent
+spec:
+  type: workflow
+  description: Daily at 11:30 AM
+  trigger:
+    type: schedule
+    schedule:
+      frequency: daily
+      timeOfDay: 11:30
+      timezone: Asia/Jerusalem
+  agentSelection:
+    agents: []
+  workflowStructure:
+    nodes:
+      - id: "1"
+        data:
+          label: Start Automation
+          trigger:
+            schedule:
+              timezone: Asia/Jerusalem
+              frequency: daily
+              time_of_day: 11:30
+            trigger_type: schedule
+          description: Daily at 11:30 AM
+        type: start
+        position:
+          x: 7
+          y: -128
+      - id: node_1777388820547_1000
+        data:
+          human:
+            task: sould sent email?
+            options:
+              - id: approve
+                label: Approve
+            assignee:
+              name: Elad Douenias
+              email: eladdo@getmodus.onmicrosoft.com
+              clerk_user_id: user_3CwbI9kiCWikqTtCpk0qJ5reg7o
+            delivery_channels:
+              - type: teams
+                teams_tenant_id: 1a179983-b287-4786-a18f-d743c6ffc2da
+                teams_user_email: eladdo@getmodus.onmicrosoft.com
+                teams_aad_user_id: 0178e3e7-721a-47ab-95f3-44f1bac1259a
+                nango_connection_id: 9bf3ba35-c277-456d-a95c-2b7b860c5795
+                teams_user_display_name: Elad Douenias
+          label: Human Node
+          description: "Human approval: Elad Douenias"
+        type: humanApproval
+        position:
+          x: 7
+          y: 32
+      - id: node_1777388925553_1000
+        data:
+          label: Action Node
+          action:
+            tool_id: slack
+            tool_name: Slack Integration
+            action_key: null
+            action_name: null
+            runtime_scope:
+              kind: nango
+              toolId: slack
+              actions:
+                - SendMessage
+              connectionId: 1990ef32-c675-4a25-824a-92b3deeec5c7
+            ai_description: send hi to "test"
+            configuredProps: null
+            action_description: null
+          description: 'Slack Integration: send hi to "test"'
+        type: action
+        position:
+          x: 7
+          y: 192
+    edges:
+      - id: e_1_out_node_1777388820547_1000
+        source: "1"
+        target: node_1777388820547_1000
+      - id: e_node_1777388820547_1000_option:approve_node_1777388925553_1000
+        source: node_1777388820547_1000
+        target: node_1777388925553_1000
+        sourceHandle: option:approve
+  access:
+    groupPermissions: {}
+    guardrails: []
+  interfaces: []

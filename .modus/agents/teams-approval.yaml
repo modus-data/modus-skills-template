@@ -1,0 +1,116 @@
+apiVersion: modus.dev/v1
+kind: Agent
+metadata:
+  externalUid: eb936fca-c5c2-4b26-a086-f69ffff90be4
+  name: Teams approval
+spec:
+  type: workflow
+  description: Daily at 4:26 PM
+  trigger:
+    type: schedule
+    schedule:
+      frequency: daily
+      timeOfDay: 16:26
+      timezone: Asia/Jerusalem
+  agentSelection:
+    agents: []
+  workflowStructure:
+    nodes:
+      - id: "1"
+        data:
+          label: Start Automation
+          trigger:
+            schedule:
+              timezone: Asia/Jerusalem
+              frequency: daily
+              time_of_day: 16:26
+            trigger_type: schedule
+          description: Daily at 4:26 PM
+        type: start
+        position:
+          x: -11
+          y: -136
+      - id: node_1777984406464_1000
+        data:
+          human:
+            task: can continue?
+            options:
+              - id: approve
+                label: Approve
+              - id: decline
+                label: Decline
+            assignee:
+              name: Elad Douenias
+              email: eladdo@modus.direct
+              clerk_user_id: user_394iVT1ubV3OXrGmIqI0a8QrXLP
+            delivery_channels:
+              - type: slack
+                slack_user_id: U0AD824A1QA
+                nango_connection_id: 8a704f2c-9d04-4e3e-87ee-cf176ca04623
+                slack_user_display_name: Elad Douenias
+          label: Human Node
+          description: "Human approval: Elad Douenias"
+        type: humanApproval
+        position:
+          x: -11
+          y: 24
+      - id: node_1777984449478_1001
+        data:
+          label: Action Node
+          action:
+            tool_id: slack
+            tool_name: Slack Integration
+            action_key: null
+            action_name: null
+            runtime_scope:
+              kind: nango
+              toolId: slack
+              actions:
+                - SendMessage
+              connectionId: 1990ef32-c675-4a25-824a-92b3deeec5c7
+            ai_description: send "yes" to cannel "test-2-"
+            configuredProps: null
+            action_description: null
+          description: 'Slack Integration: send "yes" to cannel "test-2-"'
+        type: action
+        position:
+          x: -155
+          y: 221
+      - id: node_1777984480993_1002
+        data:
+          label: Action Node
+          action:
+            tool_id: slack
+            tool_name: Slack Integration
+            action_key: null
+            action_name: null
+            runtime_scope:
+              kind: nango
+              toolId: slack
+              actions:
+                - SendMessage
+              connectionId: 1990ef32-c675-4a25-824a-92b3deeec5c7
+            ai_description: send "yes" to cannel "test-2-"
+            configuredProps: null
+            action_description: null
+          description: 'Slack Integration: send "yes" to cannel "test-2-"'
+        type: action
+        position:
+          x: 162.37938931297708
+          y: 221
+    edges:
+      - id: e_1_out_node_1777984406464_1000
+        source: "1"
+        target: node_1777984406464_1000
+      - id: e_node_1777984406464_1000_option:approve_node_1777984449478_1001
+        source: node_1777984406464_1000
+        target: node_1777984449478_1001
+        sourceHandle: option:approve
+      - id: e_node_1777984406464_1000_option:decline_node_1777984480993_1002
+        source: node_1777984406464_1000
+        target: node_1777984480993_1002
+        sourceHandle: option:decline
+  access:
+    groupPermissions: {}
+    guardrails: []
+  interfaces: []

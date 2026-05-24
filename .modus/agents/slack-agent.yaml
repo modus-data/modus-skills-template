@@ -1,0 +1,22 @@
+apiVersion: modus.dev/v1
+kind: Agent
+metadata:
+  externalUid: e5df64ac-1862-4b37-8abd-5832a8af0752
+  name: Slack agent
+spec:
+  type: task
+  description: ""
+  trigger:
+    type: manual
+  agentSelection:
+    agents:
+      - skill: web
+        priorityOrder: 2
+    model: claude-sonnet-4.6
+  workflowStructure:
+    nodes: []
+    edges: []
+  access:
+    groupPermissions: {}
+    guardrails: []
+  interfaces: []

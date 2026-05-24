@@ -1,0 +1,169 @@
+apiVersion: modus.dev/v1
+kind: Agent
+metadata:
+  externalUid: c652eac3-0d80-422c-aa31-6769985dd2c9
+  name: New Agent
+spec:
+  type: workflow
+  description: Daily at 11:30 AM
+  trigger:
+    type: schedule
+    schedule:
+      frequency: daily
+      timeOfDay: 11:30
+      timezone: Asia/Jerusalem
+  agentSelection:
+    agents: []
+  workflowStructure:
+    nodes:
+      - id: "1"
+        data:
+          label: Start Automation
+          trigger:
+            schedule:
+              timezone: Asia/Jerusalem
+              frequency: daily
+              time_of_day: 11:30
+            trigger_type: schedule
+          description: Daily at 11:30 AM
+        type: start
+        position:
+          x: 15.482702702702795
+          y: -205
+      - id: node_1777568110365_1000
+        data:
+          agent:
+            task: tell a joke
+            model: claude-sonnet-4.6
+            tools: []
+            agent_id: null
+            agent_ids: []
+            agent_name: null
+            agent_names: []
+            integrations: []
+          label: Agent Node
+          description: Direct agent task
+        type: agent
+        position:
+          x: 14
+          y: -45
+      - id: node_1777568125028_1002
+        data:
+          label: Condition Node
+          condition:
+            branches:
+              - id: "1"
+                text: is it about atoms?
+              - id: "2"
+                text: is it not about atoms?
+            branch_type: ai_condition
+          description: AI Condition (2 branches)
+        type: condition
+        position:
+          x: 14
+          y: 146
+      - id: node_1777568152531_1003
+        data:
+          human:
+            task: is the atom joke funny?
+            options:
+              - id: approve
+                label: Approve
+            assignee:
+              name: Elad Douenias
+              email: eladdo@modus.direct
+              clerk_user_id: user_394iVT1ubV3OXrGmIqI0a8QrXLP
+            delivery_channels:
+              - type: slack
+                slack_user_id: U0AD824A1QA
+                nango_connection_id: 8a704f2c-9d04-4e3e-87ee-cf176ca04623
+                slack_user_display_name: Elad Douenias
+          label: Human Node
+          description: "Human approval: Elad Douenias"
+        type: humanApproval
+        position:
+          x: -150
+          y: 341
+      - id: node_1777568183381_1004
+        data:
+          agent:
+            task: tell different joke
+            model: claude-sonnet-4.6
+            tools: []
+            agent_id: null
+            agent_ids: []
+            agent_name: null
+            agent_names: []
+            integrations: []
+          label: Agent Node
+          description: Direct agent task
+        type: agent
+        position:
+          x: -153
+          y: 517
+      - id: node_1777568212773_1005
+        data:
+          human:
+            task: is the not-atoms joke funny?
+            options:
+              - id: approve
+                label: Approve
+            assignee:
+              name: Elad Douenias
+              email: eladdo@modus.direct
+              clerk_user_id: user_394iVT1ubV3OXrGmIqI0a8QrXLP
+            delivery_channels:
+              - type: slack
+                slack_user_id: U0AD824A1QA
+                nango_connection_id: 8a704f2c-9d04-4e3e-87ee-cf176ca04623
+                slack_user_display_name: Elad Douenias
+          label: Human Node
+          description: "Human approval: Elad Douenias"
+        type: humanApproval
+        position:
+          x: 161
+          y: 334
+      - id: node_1777568231809_1006
+        data:
+          agent:
+            task: tell jokes about atoms
+            model: claude-sonnet-4.6
+            tools: []
+            agent_id: null
+            agent_ids: []
+            agent_name: null
+            agent_names: []
+            integrations: []
+          label: Agent Node
+          description: Direct agent task
+        type: agent
+        position:
+          x: 164
+          y: 515
+    edges:
+      - id: e_1_out_node_1777568110365_1000
+        source: "1"
+        target: node_1777568110365_1000
+      - id: reactflow__edge-node_1777568110365_1000-node_1777568125028_1002
+        source: node_1777568110365_1000
+        target: node_1777568125028_1002
+      - id: e_node_1777568125028_1002_branch_0_node_1777568152531_1003
+        source: node_1777568125028_1002
+        target: node_1777568152531_1003
+        sourceHandle: branch_0
+      - id: e_node_1777568152531_1003_option:approve_node_1777568183381_1004
+        source: node_1777568152531_1003
+        target: node_1777568183381_1004
+        sourceHandle: option:approve
+      - id: e_node_1777568125028_1002_branch_1_node_1777568212773_1005
+        source: node_1777568125028_1002
+        target: node_1777568212773_1005
+        sourceHandle: branch_1
+      - id: e_node_1777568212773_1005_option:approve_node_1777568231809_1006
+        source: node_1777568212773_1005
+        target: node_1777568231809_1006
+        sourceHandle: option:approve
+  access:
+    groupPermissions: {}
+    guardrails: []
+  interfaces: []

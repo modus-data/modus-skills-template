@@ -1,0 +1,23 @@
+apiVersion: modus.dev/v1
+kind: Agent
+metadata:
+  externalUid: 5c2b1ea9-619d-470c-9764-52f5469498a2
+  name: task w/o skills
+spec:
+  type: task
+  description: tell a joke
+  trigger:
+    type: schedule
+    schedule:
+      frequency: daily
+      timeOfDay: 11:30
+      timezone: Asia/Jerusalem
+  agentSelection:
+    agents: []
+  workflowStructure:
+    nodes: []
+    edges: []
+  access:
+    groupPermissions: {}
+    guardrails: []
+  interfaces: []
