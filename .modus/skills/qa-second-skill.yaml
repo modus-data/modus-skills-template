@@ -1,0 +1,24 @@
+apiVersion: modus.dev/v1
+kind: Skill
+metadata:
+  externalUid: 32999767-df70-4d7a-a687-4632a78cfefcA Second Skill
+  name: QA second baseline
+spec:
+  description: 
+  expectedOutput: ""
+  model: anthropic/claude-sonnet-4.6
+  instructions: []
+  toolset: {}
+  supervision:
+    subordinates: []
+  connections: []
+  contexts: []
+  access:
+    groupPermissions:
+      __everyone__:
+        use: true
+        manage: true
+    guardrails: []
+    ownerEmail: eladdo@modus.direct
+  interfaces: []
+  evaluations: []
