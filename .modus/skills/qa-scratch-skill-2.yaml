@@ -19,7 +19,10 @@ spec:
       __everyone__:
         use: true
         manage: true
-    guardrails: []
+    guardrails:
+      - name: qa-guard
+        description: block bad stuff
+        action: block
     ownerUserId: user_394iVT1ubV3OXrGmIqI0a8QrXLP
     ownerEmail: eladdo@modus.direct
   interfaces: []
