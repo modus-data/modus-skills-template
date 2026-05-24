@@ -13,7 +13,9 @@ spec:
     subordinates: []
   connections:
     - connectionUid: e25254f5-22b3-4380-add4-4985706b7c1c
-  contexts: []
+  contexts:
+    - kind: kb
+      ref: kb-faq
   access:
     groupPermissions:
       __everyone__:
