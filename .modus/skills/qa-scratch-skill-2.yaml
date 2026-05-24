@@ -6,7 +6,7 @@ metadata:
 spec:
   description: QA desc A.1.2 batch
   expectedOutput: ""
-  model: anthropic/claude-sonnet-4.6
+  model: nonsense/no-model
   instructions: []
   toolset: {}
   supervision:
