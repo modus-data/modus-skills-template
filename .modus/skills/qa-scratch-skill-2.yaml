@@ -26,4 +26,7 @@ spec:
     ownerUserId: user_394iVT1ubV3OXrGmIqI0a8QrXLP
     ownerEmail: eladdo@modus.direct
   interfaces: []
-  evaluations: []
+  evaluations:
+    - id: eval-qa
+      task: QA eval task
+      expectedOutput: QA expected eval output
