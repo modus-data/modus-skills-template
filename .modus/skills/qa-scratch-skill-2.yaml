@@ -10,7 +10,9 @@ spec:
   instructions:
     - one
     - two
-  toolset: {}
+  toolset:
+    integrations:
+      - zendesk
   supervision:
     subordinates: []
   connections: []
