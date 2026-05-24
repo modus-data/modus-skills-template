@@ -4,7 +4,7 @@ metadata:
   externalUid: ed920fff-08fc-49b6-b8f6-a3e39d62e089
   name: API
 spec:
-  description: this is commited from ui!
+  description: QA A.1.2 smoke 160532
   expectedOutput: ""
   model: anthropic/claude-sonnet-4.6
   instructions:
