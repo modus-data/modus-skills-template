@@ -1,0 +1,25 @@
+apiVersion: modus.dev/v1
+kind: Skill
+metadata:
+  externalUid: e24bf4ad-3844-4192-8216-20424260a2f5
+  name: QA Scratch Skill
+spec:
+  description: QA scratch baseline
+  expectedOutput: ""
+  model: anthropic/claude-sonnet-4.6
+  instructions: []
+  toolset: {}
+  supervision:
+    subordinates: []
+  connections: []
+  contexts: []
+  access:
+    groupPermissions:
+      __everyone__:
+        use: true
+        manage: true
+    guardrails: []
+    ownerUserId: user_394iVT1ubV3OXrGmIqI0a8QrXLP
+    ownerEmail: eladdo@modus.direct
+  interfaces: []
+  evaluations: []
