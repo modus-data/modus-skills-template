@@ -14,7 +14,9 @@ spec:
     integrations:
       - zendesk
   supervision:
-    subordinates: []
+    subordinates:
+      - skill: qa-child-skill
+        description: child for QA
   connections: []
   contexts: []
   access:
