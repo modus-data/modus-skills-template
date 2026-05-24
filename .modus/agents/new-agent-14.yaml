@@ -5,7 +5,7 @@ metadata:
   name: New Agent
 spec:
   type: task
-  description: QA scratch agent task for yaml QA
+  description: QA agent desc A.2.2
   trigger:
     schedule:
       timezone: Asia/Jerusalem
