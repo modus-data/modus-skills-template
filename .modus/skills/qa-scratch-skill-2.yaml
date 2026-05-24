@@ -20,7 +20,7 @@ spec:
     groupPermissions:
       __everyone__:
         use: true
-        manage: true
+        manage: false
     guardrails:
       - Never share PII in QA
     ownerUserId: user_394iVT1ubV3OXrGmIqI0a8QrXLP
