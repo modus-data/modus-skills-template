@@ -4,7 +4,7 @@ metadata:
   externalUid: e24bf4ad-3844-4192-8216-20424260a2f5
   name: QA Scratch Skill
 spec:
-  description: QA desc A.1.2 batch
+  description: QA B.1.2 pg-to-git deploy test v2
   expectedOutput: ""
   model: anthropic/claude-sonnet-4.6
   instructions: []
