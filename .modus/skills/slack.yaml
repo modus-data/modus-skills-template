@@ -24,11 +24,13 @@ spec:
         - GetFileInfo
         - GetUploadUrl
         - ListFiles
-        - SendFiles
   supervision:
     subordinates: []
   connections:
     - connectionUid: 1990ef32-c675-4a25-824a-92b3deeec5c7
+      contextPreferences:
+        path: []
+    - connectionUid: 681af5a8-e953-4ac6-898a-32dda6fe419f
       contextPreferences:
         path: []
   contexts:
@@ -37,7 +39,7 @@ spec:
         rules:
           - rules:
               - field: data_asset
-                value: "1990ef32-c675-4a25-824a-92b3deeec5c7:"
+                value: "681af5a8-e953-4ac6-898a-32dda6fe419f:"
                 operator: in
               - field: verification_status
                 value: positive,neutral
