@@ -6,7 +6,7 @@ metadata:
 spec:
   description: QA B.1.2 pg-to-git deploy test v2
   expectedOutput: ""
-  model: anthropic/claude-sonnet-4.6
+  model: nonsense/no-model
   instructions: []
   toolset: {}
   supervision:
