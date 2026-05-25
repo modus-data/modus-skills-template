@@ -16,8 +16,12 @@ spec:
       - read_file
     mcpServers: []
   supervision:
-    subordinates:
-      - skill: qa-child-skill
+    guardrails:
+      - no-pii
+      - safe-content
+    groupPermissions:
+      - admin
+      - editor
   connections: []
   contexts: []
   access:
