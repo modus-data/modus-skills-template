@@ -8,8 +8,8 @@ spec:
   expectedOutput: "QA A.1.3 expected output"
   model: anthropic/claude-sonnet-4.6
   instructions:
-    - Instr one from git
-    - Instr two from git
+    - Git instruction alpha
+    - Git instruction beta
   toolset: {}
   supervision:
     subordinates: []
