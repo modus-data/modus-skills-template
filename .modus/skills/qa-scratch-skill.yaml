@@ -4,7 +4,7 @@ metadata:
   externalUid: 89217b66-31d3-4c7e-8e4a-cd98e007f0eb
   name: QA Renamed Skill
 spec:
-  description: B.1.2 description from UI deploy
+  description: S3 skill baseline
   expectedOutput: S3 baseline checkpoint
   model: anthropic/claude-sonnet-4.6
   instructions:
