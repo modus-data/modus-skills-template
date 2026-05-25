@@ -4,7 +4,7 @@ metadata:
   externalUid: 761e0337-1992-4b2b-8ed6-5ba02d9f70dc
   name: test-1907
 spec:
-  description: "1"
+  description: "12"
   expectedOutput: ""
   model: anthropic/claude-sonnet-4.6
   instructions: []
