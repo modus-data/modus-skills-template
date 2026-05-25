@@ -20,7 +20,9 @@ spec:
       __everyone__:
         use: true
         manage: true
-    guardrails: []
+    guardrails:
+      - No PII in responses
+      - Stay on topic
     ownerUserId: user_394iVT1ubV3OXrGmIqI0a8QrXLP
     ownerEmail: eladdo@modus.direct
   interfaces: []
