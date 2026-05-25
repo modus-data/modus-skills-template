@@ -25,18 +25,12 @@ spec:
   connections: []
   contexts: []
   access:
-    groupPermissions:
-      eng-team:
-        use: true
-        manage: true
-      __everyone__:
-        use: true
-        manage: true
     guardrails:
-      - No PII in responses
-      - Stay on topic
-    ownerUserId: user_394iVT1ubV3OXrGmIqI0a8QrXLP
-    ownerEmail: eladdo@modus.direct
+      - no-pii
+    groupPermissions:
+      admin:
+        use: true
+        manage: true
   interfaces: []
   evaluations:
     - id: eval-qa-1
