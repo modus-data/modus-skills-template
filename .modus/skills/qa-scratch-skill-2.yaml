@@ -27,7 +27,12 @@ spec:
       - Never share PII in QA
     ownerUserId: user_394iVT1ubV3OXrGmIqI0a8QrXLP
     ownerEmail: admin@example.com
-  interfaces: []
+  interfaces:
+    - id: slack-qa
+      type: slack
+      name: QA Slack Interface
+      config:
+        channel: '#qa-test'
   evaluations:
     - id: eval-qa
       task: QA eval task
