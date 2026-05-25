@@ -2,7 +2,7 @@ apiVersion: modus.dev/v1
 kind: Agent
 metadata:
   externalUid: 1db439fe-77fd-4031-9ee8-242f23204d19
-  name: QA Scratch Agent
+  name: QA Renamed Agent
 spec:
   type: task
   description: QA scratch agent task for yaml QA
