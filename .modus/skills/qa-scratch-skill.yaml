@@ -12,7 +12,9 @@ spec:
     - Git instruction beta
   toolset: {}
   supervision:
-    subordinates: []
+    subordinates:
+      - skill: qa-child-skill
+        supervisorInstructions: Review and approve
   connections: []
   contexts: []
   access:
