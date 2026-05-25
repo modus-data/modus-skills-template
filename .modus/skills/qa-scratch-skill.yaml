@@ -4,8 +4,8 @@ metadata:
   externalUid: 89217b66-31d3-4c7e-8e4a-cd98e007f0eb
   name: QA Renamed Skill
 spec:
-  description: QA final baseline description
-  expectedOutput: "QA sync checkpoint"
+  description: B.1.2 description from UI deploy
+  expectedOutput: QA sync checkpoint
   model: anthropic/claude-sonnet-4.6
   instructions:
     - Git instruction alpha
@@ -14,15 +14,14 @@ spec:
   supervision:
     subordinates:
       - skill: qa-child-skill
-        supervisorInstructions: Review and approve
   connections: []
   contexts: []
   access:
     groupPermissions:
-      __everyone__:
+      eng-team:
         use: true
         manage: true
-      eng-team:
+      __everyone__:
         use: true
         manage: true
     guardrails:
