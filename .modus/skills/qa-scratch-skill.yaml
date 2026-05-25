@@ -7,7 +7,9 @@ spec:
   description: S3 description test value
   expectedOutput: S3 baseline checkpoint
   model: openai/gpt-4o
-  instructions: S3 test instructions content
+  instructions:
+    - S3 instruction alpha
+    - S3 instruction beta
   toolset: {}
   supervision:
     subordinates:
