@@ -32,7 +32,8 @@ spec:
       type: slack
       name: QA Slack Interface
       config:
-        channel: '#qa-test'
+        channel: "#qa-test"
+      secretRefs: {}
   evaluations:
     - id: eval-qa
       task: QA eval task
