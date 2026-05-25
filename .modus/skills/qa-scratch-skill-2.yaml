@@ -14,7 +14,7 @@ spec:
   supervision:
     subordinates: []
   connections:
-    - connectionUid: 00000000-0000-0000-0000-000000bogus
+    - connectionUid: e25254f5-22b3-4380-add4-4985706b7c1c
   contexts:
     - ref: kb-faq
       kind: kb
