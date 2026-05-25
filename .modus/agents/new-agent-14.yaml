@@ -2,7 +2,7 @@ apiVersion: modus.dev/v1
 kind: Agent
 metadata:
   externalUid: 1db439fe-77fd-4031-9ee8-242f23204d19
-  name: QA Renamed Agent
+  name: S3 Agent Name Test
 spec:
   type: task
   description: S3 agent baseline
