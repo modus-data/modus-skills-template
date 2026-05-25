@@ -5,7 +5,7 @@ metadata:
   name: S3 Agent Name Test
 spec:
   type: task
-  description: S3 agent baseline
+  description: S3 agent description test
   trigger:
     type: schedule
     schedule:
