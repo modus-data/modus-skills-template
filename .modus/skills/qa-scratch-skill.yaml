@@ -4,7 +4,7 @@ metadata:
   externalUid: 89217b66-31d3-4c7e-8e4a-cd98e007f0eb
   name: S3 Skill Name Test
 spec:
-  description: S3 skill baseline
+  description: S3 description test value
   expectedOutput: S3 baseline checkpoint
   model: anthropic/claude-sonnet-4.6
   instructions:
