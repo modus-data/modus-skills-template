@@ -21,7 +21,7 @@ spec:
     groupPermissions:
       __everyone__:
         use: true
-        manage: false
+        manage: true
       eng-team:
         use: true
         manage: true
