@@ -21,6 +21,9 @@ spec:
     groupPermissions:
       __everyone__:
         use: true
+        manage: false
+      eng-team:
+        use: true
         manage: true
     guardrails:
       - No PII in responses
