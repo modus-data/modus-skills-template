@@ -5,7 +5,7 @@ metadata:
   name: QA Renamed Agent
 spec:
   type: task
-  description: QA final agent v2
+  description: S3 agent apply test
   trigger:
     type: schedule
     schedule:
