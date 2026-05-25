@@ -6,7 +6,7 @@ metadata:
 spec:
   description: S3 description test value
   expectedOutput: S3 baseline checkpoint
-  model: anthropic/claude-sonnet-4.6
+  model: openai/gpt-99-turbo
   instructions:
     - S3 instruction alpha
     - S3 instruction beta
