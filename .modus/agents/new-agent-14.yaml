@@ -16,7 +16,7 @@ spec:
     agents:
       - skill: qa-child-skill
         priorityOrder: 1
-    model: claude-sonnet-4.6
+    model: anthropic/claude-sonnet-4.6
   workflowStructure:
     nodes: []
     edges: []
