@@ -2,7 +2,7 @@ apiVersion: modus.dev/v1
 kind: Skill
 metadata:
   externalUid: 89217b66-31d3-4c7e-8e4a-cd98e007f0eb
-  name: QA Scratch Skill
+  name: QA Renamed Skill
 spec:
   description: QA scratch baseline
   expectedOutput: ""
