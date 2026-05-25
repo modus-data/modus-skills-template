@@ -9,7 +9,7 @@ spec:
   trigger:
     type: schedule
     schedule:
-      frequency: daily
+      frequency: weekly
       timeOfDay: 09:00
       timezone: Asia/Jerusalem
   agentSelection:
