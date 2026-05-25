@@ -26,7 +26,7 @@ spec:
     guardrails:
       - Never share PII in QA
     ownerUserId: user_394iVT1ubV3OXrGmIqI0a8QrXLP
-    ownerEmail: eladdo@modus.direct
+    ownerEmail: admin@example.com
   interfaces: []
   evaluations:
     - id: eval-qa
