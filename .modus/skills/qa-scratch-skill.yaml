@@ -4,7 +4,7 @@ metadata:
   externalUid: 89217b66-31d3-4c7e-8e4a-cd98e007f0eb
   name: QA Renamed Skill
 spec:
-  description: QA A.1.2 description test
+  description: QA final baseline description
   expectedOutput: "QA A.1.3 expected output"
   model: anthropic/claude-sonnet-4.6
   instructions:
