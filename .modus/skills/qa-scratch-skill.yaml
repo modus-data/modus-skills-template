@@ -30,7 +30,9 @@ spec:
       - Stay on topic
     ownerUserId: user_394iVT1ubV3OXrGmIqI0a8QrXLP
     ownerEmail: eladdo@modus.direct
-  interfaces: []
+  interfaces:
+    - type: slack
+      channelFilter: qa-channel
   evaluations:
     - id: eval-qa-1
       task: QA eval task
