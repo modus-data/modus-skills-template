@@ -2,7 +2,7 @@ apiVersion: modus.dev/v1
 kind: Skill
 metadata:
   externalUid: 89217b66-31d3-4c7e-8e4a-cd98e007f0eb
-  name: QA Renamed Skill
+  name: S3 Skill Name Test
 spec:
   description: S3 skill baseline
   expectedOutput: S3 baseline checkpoint
