@@ -5,7 +5,7 @@ metadata:
   name: QA Renamed Agent
 spec:
   type: task
-  description: QA agent final desc
+  description: QA final agent v2
   trigger:
     type: schedule
     schedule:
