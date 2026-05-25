@@ -5,7 +5,7 @@ metadata:
   name: QA Renamed Skill
 spec:
   description: B.1.2 description from UI deploy
-  expectedOutput: QA sync checkpoint
+  expectedOutput: S3 baseline checkpoint
   model: anthropic/claude-sonnet-4.6
   instructions:
     - Git instruction alpha
