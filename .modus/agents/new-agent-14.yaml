@@ -9,7 +9,7 @@ spec:
   trigger:
     type: schedule
     schedule:
-      cron: 0 9 * * 1
+      frequency: weekly
   agentSelection:
     agents:
       - skill: qa-child-skill
