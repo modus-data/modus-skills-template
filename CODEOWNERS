@@ -1,3 +1,6 @@
 # Add owners per directory once you start editing manifests, e.g.:
 # .modus/skills/   @your-org/skills-team
 # .modus/agents/   @your-org/agents-team
+
+# CI workflows and the secrets they reference: the infra team approves changes.
+/.github/   @modus-data/infra
